@@ -26,8 +26,8 @@ The team showcase for **SHAIDS — Students Hive of AI & DS** at Datta Meghe Col
 Requires Node.js 18 or newer.
 
 ```bash
-git clone https://github.com/Muhammadsaqlain-n1/shaids-meet-the-team.git
-cd shaids-meet-the-team
+git clone https://github.com/Muhammadsaqlain-n1/Shaids_Team.git
+cd Shaids_Team
 npm install
 npm run dev
 ```
